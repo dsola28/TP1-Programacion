@@ -1,2 +1,2 @@
-# TP-1---Programaci-n-I
+# TP1-ProgramaciónI
 Trabajo práctico N1 - C2 Programación I
