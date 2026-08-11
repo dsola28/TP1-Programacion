@@ -2,6 +2,8 @@
 
 Trabajo práctico N1 - C2 Programación I: "A la mesa"
 
+- Sistema de reservas de restaurantes
+
 Integrantes: 
 - Dolores Solá
 - Dante Piazza
