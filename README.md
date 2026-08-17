@@ -11,3 +11,5 @@ Integrantes:
 - Sofía González
 - Vito Marchina
 
+- print("hola chiquilines quieren reserar una mesa? -1 para terminar")
+
