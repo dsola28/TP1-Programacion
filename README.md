@@ -10,5 +10,4 @@ Integrantes:
 - Román Nunell
 - Sofía González
 - Vito Marchina
--aiscbaibaiucaiuoc
 
