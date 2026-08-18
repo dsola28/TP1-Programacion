@@ -11,4 +11,3 @@ Integrantes:
 - Sofía González
 - Vito Marchina
 
-yo no fui
